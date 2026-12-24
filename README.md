@@ -1,16 +1,15 @@
-## Hi there 👋
+Notes from shiur of Rabbi Yoel Rabin, Mir Yeshiva
 
-<!--
-**YeshivaShiurim2010/YeshivaShiurim2010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Year 5770 - Bava Kama
 
-Here are some ideas to get you started:
+Year 5770 - Kidushin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Year 5771 - Bava Metzia
+
+Year 5772 - Bava Basra
+
+Year 5773 - Yevamos
+
+Also weekly summary sheets for some.
+
+Also analysis of the lomdus method with examples from the shiurim
